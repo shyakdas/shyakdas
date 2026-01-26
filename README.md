@@ -1,114 +1,54 @@
 ![banner](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=260&text=Mobile%20Engineering%20at%20Scale&fontSize=48&fontColor=ffffff&animation=blinking&desc=Android%20•%20iOS%20•%20Kotlin%20Multiplatform&descAlignY=70)
 
-<h1 align="center">Hi 👋, I'm Shyak Das</h1>
-<h3 align="center">
-Mobile Tech Lead | Android • iOS • Kotlin Multiplatform (KMP)
-</h3>
+<br/>
+
+<h1 align="center">Shyak Das</h1>
 
 <p align="center">
-Building scalable, high-performance mobile applications with a strong focus on architecture, performance, and user experience.
+  <strong>Mobile Tech Lead</strong><br/>
+  Android • iOS • Kotlin Multiplatform (KMP)
 </p>
 
-<img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=shyakdas&label=Profile%20Views&color=0e75b6&style=flat" alt="shyakdas" />
+<p align="center">
+  <em>
+    Building scalable, high-performance mobile platforms with a strong focus on
+    architecture, reliability, and user experience.
+  </em>
 </p>
 
----
-
-## 👨‍💼 About Me
-
-- 🚀 **Mobile Tech Lead** with hands-on experience in **Android, iOS & Cross-Platform**
-- 🧠 Strong in **Mobile Architecture, Design Patterns & Scalability**
-- 🔄 Actively building and advocating **Kotlin Multiplatform (KMP)** solutions
-- 🤝 Passionate about **mentoring developers & driving technical decisions**
-- 📱 Focused on delivering **production-ready, maintainable apps**
-
----
-
-## 🛠️ Current Focus
-
-- 🔭 Leading development on **[Alarm Buddy](https://github.com/shyakdas/AlarmBuddy)**
-- ✅ Recently completed **[News Buddy – Jetpack Compose](https://github.com/shyakdas/New-App---Jetpack-Compose)**
-- 🌱 Exploring **Advanced KMP, Compose Multiplatform & Modern iOS Architectures**
-- 👨‍💻 All projects 👉 **https://github.com/shyakdas?tab=repositories**
-
----
-
-## 💬 Ask Me About
-
-- Android (Kotlin, Jetpack, Compose, Architecture)
-- iOS (Swift, UIKit / SwiftUI)
-- Kotlin Multiplatform (KMP)
-- Mobile app performance & scalability
-- CI/CD for mobile apps
-- Building products from **idea → production**
-
----
-
-## 📫 Reach Me
-
-- 📧 **shyak.das.official@gmail.com**
-- 💼 Open to **Mobile Lead / Staff Engineer discussions**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://linkedin.com/in/shyakdas" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-<a href="https://stackoverflow.com/users/shyak-das" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" height="30" width="40" />
-</a>
-<a href="https://instagram.com/shayak.das" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
-</a>
-<a href="https://www.leetcode.com/shyakdas007" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shyakdas&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
-## 🧰 Tech Stack
+<img align="right" width="360" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
-### 📱 Mobile
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" width="40"/>
-</p>
+## 🧭 Professional Snapshot
 
-### 🧩 Frameworks & Tools
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/bestofjs/bestofjs-webui/public/logos/realm.svg" width="40"/>
-</p>
-
-### 🎨 Design
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
-</p>
+- 🚀 Mobile Tech Lead with hands-on expertise across **Android, iOS & Cross-Platform**
+- 🧠 Strong foundation in **mobile architecture, design patterns & scalability**
+- 🔄 Driving adoption of **Kotlin Multiplatform (KMP)** for shared business logic
+- 🤝 Passionate about **mentorship, code quality & technical leadership**
+- 📱 Obsessed with building **production-ready, maintainable mobile systems**
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Current Focus
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shyakdas&show_icons=true&layout=compact"/>
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=shyakdas&show_icons=true"/>
-</p>
+- 🔭 Leading development of **[Alarm Buddy](https://github.com/shyakdas/AlarmBuddy)**
+- ✅ Recently shipped **[News Buddy — Jetpack Compose](https://github.com/shyakdas/New-App---Jetpack-Compose)**
+- 🌱 Exploring **advanced KMP, Compose Multiplatform & modern iOS architectures**
+- ⚙️ Explore my mobile engineering playground  
+  👉 https://github.com/shyakdas?tab=repositories
 
 ---
 
-### ⚡ Philosophy
-> **Great mobile apps aren’t just written — they’re architected, scaled, and evolved.**
+## 💡 Areas of Expertise
+
+```text
+Android        → Kotlin, Jetpack, Compose, Architecture
+iOS            → Swift, UIKit, SwiftUI
+Cross-Platform → Kotlin Multiplatform (KMP)
+Engineering    → Performance, Scalability, CI/CD
+Delivery       → Idea → Architecture → Production
