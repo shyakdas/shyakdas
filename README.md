@@ -1,4 +1,4 @@
-![logo](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Shyak%20Das&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Mobile%20Tech%20Lead%20%7C%20Android%20%7C%20iOS%20%7C%20KMP&descAlignY=65)
 
 <h1 align="center">Hi 👋, I'm Shyak Das</h1>
 <h3 align="center">
@@ -94,7 +94,6 @@ Building scalable, high-performance mobile applications with a strong focus on a
 ### 🎨 Design
 <p align="left">
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" width="40"/>
 </p>
 
 ---
@@ -107,10 +106,6 @@ Building scalable, high-performance mobile applications with a strong focus on a
 
 <p>
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=shyakdas&show_icons=true"/>
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shyakdas"/>
 </p>
 
 ---
