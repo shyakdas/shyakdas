@@ -1,4 +1,4 @@
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Shyak%20Das&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Mobile%20Tech%20Lead%20%7C%20Android%20%7C%20iOS%20%7C%20KMP&descAlignY=65)
+![banner](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=260&text=Mobile%20Engineering%20at%20Scale&fontSize=48&fontColor=ffffff&animation=blinking&desc=Android%20•%20iOS%20•%20Kotlin%20Multiplatform&descAlignY=70)
 
 <h1 align="center">Hi 👋, I'm Shyak Das</h1>
 <h3 align="center">
