@@ -1,54 +1,122 @@
-![banner](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=260&text=Mobile%20Engineering%20at%20Scale&fontSize=48&fontColor=ffffff&animation=blinking&desc=Android%20•%20iOS%20•%20Kotlin%20Multiplatform&descAlignY=70)
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shyak%20Das&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Tech%20Lead%20%E2%80%A2%20Android%20%E2%80%A2%20iOS%20%E2%80%A2%20Kotlin%20Multiplatform&descSize=18&descAlignY=58" alt="Shyak Das banner"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shyakdas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:shyak.das.official@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://stackoverflow.com/users/6682320/shyak-das"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+  <a href="https://leetcode.com/shyakdas007/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+</p>
+
+<p align="center">
+  <b>12+ years building mobile products</b> · Bangalore, India<br/>
+  I design mobile platforms that scale — clean architecture, shared Kotlin code across Android & iOS,
+  and apps that stay fast, private and maintainable in production.
+</p>
+
+---
+
+## 🚀 Flagship Project
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 📸 [Picmorrow — Photo Tasks](https://github.com/shyakdas/Picmorrow-Photo-Tasks)
+**Point. Snap. Done.** — turn any photo into a task in seconds.
+
+- 🤖 **On-device AI** reads the photo and fills in title, notes and category — no upload, no API key, works offline
+- ⏰ Detects deadlines (*"Collect by 8 Dec"*) and suggests a one-tap reminder
+- 🅿️ Pulls parking level & bay (*"B2 · C14"*) straight from the photo
+- 📱 **One codebase, two platforms** — Compose Multiplatform, ML Kit on Android, Apple Vision on iOS behind a shared `PhotoTextReader`
+- 🔒 Local-first: no account, your photos never leave the phone
+
+</td>
+<td width="40%" valign="top">
+
+`Kotlin Multiplatform` `Compose Multiplatform`
+`ML Kit` `Apple Vision` `Clean Architecture`
+`Android` `iOS` `MIT License`
 
 <br/>
 
-<h1 align="center">Shyak Das</h1>
+<a href="https://github.com/shyakdas/Picmorrow-Photo-Tasks">
+  <img src="https://img.shields.io/github/stars/shyakdas/Picmorrow-Photo-Tasks?style=social" alt="Stars"/>
+</a>
+<a href="https://github.com/shyakdas/Picmorrow-Photo-Tasks/commits">
+  <img src="https://img.shields.io/github/last-commit/shyakdas/Picmorrow-Photo-Tasks?style=flat-square&color=2c5364" alt="Last commit"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⭐ Featured Work
+
+| Project | What it is | Stack | ⭐ |
+|---|---|---|---|
+| 💰 [**MoneyTrack**](https://github.com/shyakdas/moneytrack-expense-tracker) | Privacy-first expense tracker — PIN lock, recurring expenses, offline storage, reusable design system | Compose · Hilt · Room · Paparazzi · detekt · CI | ![](https://img.shields.io/github/stars/shyakdas/moneytrack-expense-tracker?style=flat-square&label=) |
+| 🔔 [**Floating Notification Library**](https://github.com/shyakdas/Floating-Notification-Libary-for-Tablet) | Drop-in floating notification library for tablet apps | Kotlin · MVVM | ![](https://img.shields.io/github/stars/shyakdas/Floating-Notification-Libary-for-Tablet?style=flat-square&label=) |
+| 👁️ [**Google Vision API**](https://github.com/shyakdas/GoogleVisionApi) | Image recognition on Android with Google Vision | Java · Vision API | ![](https://img.shields.io/github/stars/shyakdas/GoogleVisionApi?style=flat-square&label=) |
+| ✅ [**Task Manager**](https://github.com/shyakdas/Task-Manager-With-Kotlin) | Offline to-do app with reactive data layer | Kotlin · RxJava · Room | ![](https://img.shields.io/github/stars/shyakdas/Task-Manager-With-Kotlin?style=flat-square&label=) |
+| 📰 [**Jet News**](https://github.com/shyakdas/Jet-News) | News app built fully in Jetpack Compose | Kotlin · Compose | ![](https://img.shields.io/github/stars/shyakdas/Jet-News?style=flat-square&label=) |
+| 🍎 [**iOS Blog App**](https://github.com/shyakdas/iOS---Blog-App) | Blog app on Firebase with CI/CD | Swift · Firebase · SPM | ![](https://img.shields.io/github/stars/shyakdas/iOS---Blog-App?style=flat-square&label=) |
+
+<p align="right"><a href="https://github.com/shyakdas?tab=repositories">All repositories →</a></p>
+
+---
+
+## 🧠 What I Bring
+
+```kotlin
+object ShyakDas {
+    val role        = "Mobile Tech Lead"
+    val experience  = "12+ years"
+    val platforms   = listOf("Android", "iOS", "Kotlin Multiplatform")
+    val architecture = listOf("Clean Architecture", "MVVM / MVI", "Modularization", "Design Systems")
+    val quality     = listOf("Unit & Snapshot Testing", "Static Analysis", "CI/CD", "Performance")
+    val leadership  = listOf("Technical direction", "Code reviews", "Mentoring", "Idea → Production")
+    val currently   = "Shipping Picmorrow on Android & iOS with on-device AI"
+}
+```
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <strong>Mobile Tech Lead</strong><br/>
-  Android • iOS • Kotlin Multiplatform (KMP)
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,java,gradle,firebase,git,github,githubactions&theme=dark" alt="Tech stack"/>
 </p>
 
 <p align="center">
-  <em>
-    Building scalable, high-performance mobile platforms with a strong focus on
-    architecture, reliability, and user experience.
-  </em>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shyakdas&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Compose%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ML%20Kit-FF6F00?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/detekt%20%7C%20ktlint-2c5364?style=flat-square"/>
 </p>
 
 ---
 
-<img align="right" width="360" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+## 📊 GitHub Activity
 
-## 🧭 Professional Snapshot
-
-- 🚀 Mobile Tech Lead with hands-on expertise across **Android, iOS & Cross-Platform**
-- 🧠 Strong foundation in **mobile architecture, design patterns & scalability**
-- 🔄 Driving adoption of **Kotlin Multiplatform (KMP)** for shared business logic
-- 🤝 Passionate about **mentorship, code quality & technical leadership**
-- 📱 Obsessed with building **production-ready, maintainable mobile systems**
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shyakdas&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyakdas&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
 
 ---
 
-## 🎯 Current Focus
+<p align="center">
+  <b>Open to conversations about mobile architecture, KMP adoption and engineering leadership.</b><br/>
+  <a href="mailto:shyak.das.official@gmail.com">shyak.das.official@gmail.com</a>
+</p>
 
-- 🔭 Leading development of **[Alarm Buddy](https://github.com/shyakdas/AlarmBuddy)**
-- ✅ Recently shipped **[News Buddy — Jetpack Compose](https://github.com/shyakdas/New-App---Jetpack-Compose)**
-- 🌱 Exploring **advanced KMP, Compose Multiplatform & modern iOS architectures**
-- ⚙️ Explore my mobile engineering playground  
-  👉 https://github.com/shyakdas?tab=repositories
-
----
-
-## 💡 Areas of Expertise
-
-```text
-Android        → Kotlin, Jetpack, Compose, Architecture
-iOS            → Swift, UIKit, SwiftUI
-Cross-Platform → Kotlin Multiplatform (KMP)
-Engineering    → Performance, Scalability, CI/CD
-Delivery       → Idea → Architecture → Production
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
