@@ -4,6 +4,7 @@
 </p>
 
 <p align="center">
+  <a href="https://shyakdas.github.io/"><img src="https://img.shields.io/badge/Website-shyakdas.github.io-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/shyakdas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:shyak.das.official@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://stackoverflow.com/users/6682320/shyak-das"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
@@ -13,7 +14,66 @@
 <p align="center">
   <b>12+ years building mobile products</b> · Bangalore, India<br/>
   I design mobile platforms that scale — clean architecture, shared Kotlin code across Android & iOS,
-  and apps that stay fast, private and maintainable in production.
+  and apps that stay fast, private and maintainable in production.<br/>
+  🌐 My apps live at <a href="https://shyakdas.github.io/"><b>shyakdas.github.io</b></a>
+</p>
+
+---
+
+## 🆕 Now Releasing
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 💰 [MoneyTrack — Daily Expense Tracker](https://github.com/shyakdas/moneytrack-expense-tracker)
+**Money clarity, every day.** Know what's left to spend this month, and how much a day keeps you on track.
+
+- 🎙️ **Add by voice** — say *"Spent 250 on lunch with GPay yesterday"* and it fills in amount, category and date (23 languages)
+- 📊 Monthly budget with a daily amount that keeps you on track
+- 💳 UPI, cards or cash — note how you paid, from GPay and Paytm to cards and cash
+- 📄 Clean PDF statements (CSV too), gentle reminders, PIN or fingerprint lock
+- 🔒 Private by design: no account, no ads, your spending never leaves the phone
+
+🚀 **Coming soon to Google Play** · in testing now<br/>
+🌐 [Website](https://shyakdas.github.io/moneytrack/) · ▶️ [30-second tour](https://youtu.be/5Dxtl82MQwc)
+
+</td>
+<td width="40%" valign="top">
+
+`Kotlin Multiplatform` `Jetpack Compose`
+`Hilt` `Room` `Paparazzi` `detekt` `CI`
+
+<br/>
+
+<a href="https://github.com/shyakdas/moneytrack-expense-tracker">
+  <img src="https://img.shields.io/github/stars/shyakdas/moneytrack-expense-tracker?style=social" alt="Stars"/>
+</a>
+<a href="https://github.com/shyakdas/moneytrack-expense-tracker/commits">
+  <img src="https://img.shields.io/github/last-commit/shyakdas/moneytrack-expense-tracker?style=flat-square&color=2c5364" alt="Last commit"/>
+</a>
+
+<br/><br/>
+
+<a href="https://youtu.be/5Dxtl82MQwc">
+  <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/promo-video-thumbnail.jpg" width="100%" alt="Watch the MoneyTrack promo video"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://shyakdas.github.io/moneytrack/">
+    <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/feature-graphic.png" width="720" alt="MoneyTrack: money clarity, every day"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/01-know-whats-left.png" width="160" alt="Know what's left to spend"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/02-add-by-voice.png" width="160" alt="Add spends by voice"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/04-monthly-budget.png" width="160" alt="Set a monthly budget"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/moneytrack-expense-tracker/main/docs/store/05-pdf-export.png" width="160" alt="Export a PDF or CSV"/>
 </p>
 
 ---
@@ -32,6 +92,8 @@
 - 🅿️ Pulls parking level & bay (*"B2 · C14"*) straight from the photo
 - 📱 **One codebase, two platforms** — Compose Multiplatform, ML Kit on Android, Apple Vision on iOS behind a shared `PhotoTextReader`
 - 🔒 Local-first: no account, your photos never leave the phone
+
+🌐 [Website](https://shyakdas.github.io/picmorrow/)
 
 </td>
 <td width="40%" valign="top">
@@ -59,7 +121,6 @@
 
 | Project | What it is | Stack | ⭐ |
 |---|---|---|---|
-| 💰 [**MoneyTrack**](https://github.com/shyakdas/moneytrack-expense-tracker) | Privacy-first expense tracker — PIN lock, recurring expenses, offline storage, reusable design system | Compose · Hilt · Room · Paparazzi · detekt · CI | ![](https://img.shields.io/github/stars/shyakdas/moneytrack-expense-tracker?style=flat-square&label=) |
 | 🔔 [**Floating Notification Library**](https://github.com/shyakdas/Floating-Notification-Libary-for-Tablet) | Drop-in floating notification library for tablet apps | Kotlin · MVVM | ![](https://img.shields.io/github/stars/shyakdas/Floating-Notification-Libary-for-Tablet?style=flat-square&label=) |
 | 👁️ [**Google Vision API**](https://github.com/shyakdas/GoogleVisionApi) | Image recognition on Android with Google Vision | Java · Vision API | ![](https://img.shields.io/github/stars/shyakdas/GoogleVisionApi?style=flat-square&label=) |
 | ✅ [**Task Manager**](https://github.com/shyakdas/Task-Manager-With-Kotlin) | Offline to-do app with reactive data layer | Kotlin · RxJava · Room | ![](https://img.shields.io/github/stars/shyakdas/Task-Manager-With-Kotlin?style=flat-square&label=) |
@@ -80,7 +141,8 @@ object ShyakDas {
     val architecture = listOf("Clean Architecture", "MVVM / MVI", "Modularization", "Design Systems")
     val quality     = listOf("Unit & Snapshot Testing", "Static Analysis", "CI/CD", "Performance")
     val leadership  = listOf("Technical direction", "Code reviews", "Mentoring", "Idea → Production")
-    val currently   = "Shipping Picmorrow on Android & iOS with on-device AI"
+    val currently   = listOf("Releasing MoneyTrack on Google Play", "Shipping Picmorrow on Android & iOS with on-device AI")
+    val website     = "https://shyakdas.github.io"
 }
 ```
 
