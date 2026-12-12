@@ -93,7 +93,8 @@
 - 📱 **One codebase, two platforms** — Compose Multiplatform, ML Kit on Android, Apple Vision on iOS behind a shared `PhotoTextReader`
 - 🔒 Local-first: no account, your photos never leave the phone
 
-🌐 [Website](https://shyakdas.github.io/picmorrow/)
+🧪 **In closed testing on Google Play** · version 1.1.0<br/>
+🌐 [Website](https://shyakdas.github.io/picmorrow/) · ▶️ [30-second demo](https://www.youtube.com/watch?v=D0iQwIuJKoU)
 
 </td>
 <td width="40%" valign="top">
