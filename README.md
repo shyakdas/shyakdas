@@ -1,6 +1,6 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shyak%20Das&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Mobile%20Tech%20Lead%20%E2%80%A2%20Android%20%E2%80%A2%20iOS%20%E2%80%A2%20Kotlin%20Multiplatform&descSize=18&descAlignY=58" alt="Shyak Das banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shyak%20Das&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Senior%20Mobile%20Engineer%20%E2%80%A2%20Android%20%E2%80%A2%20iOS%20%E2%80%A2%20Kotlin%20Multiplatform&descSize=18&descAlignY=58" alt="Shyak Das banner"/>
 </p>
 
 <p align="center">
@@ -12,11 +12,30 @@
 </p>
 
 <p align="center">
-  <b>12+ years building mobile products</b> · Bangalore, India<br/>
-  I design mobile platforms that scale — clean architecture, shared Kotlin code across Android & iOS,
-  and apps that stay fast, private and maintainable in production.<br/>
+  <b>10+ years building mobile apps and SDKs</b> · Bengaluru, India<br/>
+  I led Android for a streaming platform with 30+ partner deployments, and now work on banking security.<br/>
+  Co-inventor of two U.S. patents. I also design and build my own apps and games.<br/>
   🌐 My apps live at <a href="https://shyakdas.github.io/"><b>shyakdas.github.io</b></a>
 </p>
+
+---
+
+## 💼 Work
+
+| | Where | What I work on |
+|---|---|---|
+| 🏦 **2025 to now** | **Commonwealth Bank of Australia** · Senior Software Engineer | A mobile SDK that helps protect banking customers from scams |
+| 📺 **2020 to 2025** | **Xperi** · Senior Software Engineer, Android | Led Android for a streaming platform: live TV, on-demand and recordings, with ExoPlayer, Chromecast, Compose and KMP |
+| 🤝 **2018 to 2020** | **Jifflenow** · Software Engineer | QR and NFC features for a sales platform, and the move from Java to Kotlin |
+| 🎬 **2018** | **AdView Technology** · Android Developer | Short-form video, with a custom camera and player |
+| 📚 **2015 to 2018** | **BYJU'S** · Android Developer | An assessment engine that adapts to each learner |
+
+**💡 Two granted U.S. patents, as co-inventor**
+
+- [US 11,490,163 B1](https://patents.google.com/patent/US11490163B1/en): Content Recommendation Based on a System Prediction and User Behavior
+- [US 12,519,861 B2](https://patents.google.com/patent/US12519861B2/en): Systems and Methods to Access Personalized Recommendation on Public Device Without Logging In
+
+**🏆 Two-time global hackathon winner** at Xperi, 2022 and 2024
 
 ---
 
@@ -94,7 +113,7 @@
 - 📱 **One codebase, Android and iOS**: Compose Multiplatform UI, Gemini through Firebase AI Logic, an AI badge on every answer
 
 🚧 **In development** · Google Play next<br/>
-🌐 [Website](https://shyakdas.github.io/bageecha/) · ▶️ [30-second tour](https://github.com/shyakdas/Bageecha/blob/main/docs/store/promo-video.mp4)
+🌐 [Website](https://shyakdas.github.io/bageecha/) · ▶️ [30-second tour](https://youtu.be/dxcEE5jdzZA)
 
 </td>
 <td width="40%" valign="top">
@@ -114,7 +133,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/shyakdas/Bageecha/blob/main/docs/store/promo-video.mp4">
+<a href="https://youtu.be/dxcEE5jdzZA">
   <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/promo-video-thumbnail.jpg" width="100%" alt="Watch the Bageecha promo video"/>
 </a>
 
@@ -137,6 +156,60 @@
 
 ---
 
+## 🎮 My First Games
+
+Two small puzzle games about growing up in India. **10 levels each, playable offline**, and no ad unless you ask for one.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏏 [Gully Fielding](https://github.com/shyakdas/GullyFielding)
+**You know where the ball will go. Put your friends in the way.**
+
+<a href="https://youtu.be/TR5GIGeaONM">
+  <img src="https://raw.githubusercontent.com/shyakdas/GullyFielding/main/docs/images/video.jpg" width="100%" alt="Watch the Gully Fielding video"/>
+</a>
+
+- 🎾 Every ball shows its path before you bowl
+- 🧢 Each friend fields in their own way
+- 🪟 Don't break Sharma uncle's window
+
+🌐 [Website](https://shyakdas.github.io/gully-fielding/) · ▶️ [One-minute video](https://youtu.be/TR5GIGeaONM)
+
+</td>
+<td width="50%" valign="top">
+
+### 💡 [Power Cut](https://github.com/shyakdas/PowerCut)
+**One inverter, five people, and everyone wants something.**
+
+<a href="https://youtu.be/bfFIThRFUFc">
+  <img src="https://raw.githubusercontent.com/shyakdas/PowerCut/main/docs/images/video.jpg" width="100%" alt="Watch the Power Cut video"/>
+</a>
+
+- 🔌 Choose which rooms get power, 10 minutes at a time
+- 👵 Dadi wants her fan, Papa wants the match
+- 🔋 Make the battery last until the light is back
+
+🌐 [Website](https://shyakdas.github.io/power-cut/) · ▶️ [One-minute video](https://youtu.be/bfFIThRFUFc)
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyakdas/GullyFielding/main/docs/images/2_field.png" width="160" alt="Set the field in Gully Fielding"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/GullyFielding/main/docs/images/3_catch.png" width="160" alt="Take the catch"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/PowerCut/main/docs/images/2_rooms.png" width="160" alt="Share the power in Power Cut"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/PowerCut/main/docs/images/3_light_back.png" width="160" alt="Light aa gayi"/>
+</p>
+
+<p align="center">
+  🚧 <b>In testing on Android</b> · <code>Kotlin Multiplatform</code> <code>Compose Multiplatform</code> <code>Firebase</code>
+</p>
+
+---
+
 ## 🚀 Flagship Project
 
 <table>
@@ -152,7 +225,7 @@
 - 📱 **One codebase, two platforms** — Compose Multiplatform, ML Kit on Android, Apple Vision on iOS behind a shared `PhotoTextReader`
 - 🔒 Local-first: no account, your photos never leave the phone
 
-🧪 **In closed testing on Google Play** · version 1.1.0<br/>
+🧪 **In closed testing on Google Play** · version 1.2.0<br/>
 🌐 [Website](https://shyakdas.github.io/picmorrow/) · ▶️ [30-second demo](https://www.youtube.com/watch?v=D0iQwIuJKoU)
 
 </td>
@@ -195,13 +268,15 @@
 
 ```kotlin
 object ShyakDas {
-    val role        = "Mobile Tech Lead"
-    val experience  = "12+ years"
+    val role        = "Senior Mobile Engineer"
+    val experience  = "10+ years"
     val platforms   = listOf("Android", "iOS", "Kotlin Multiplatform")
+    val domains     = listOf("Streaming", "Banking security", "Learning")
+    val patents     = 2
     val architecture = listOf("Clean Architecture", "MVVM / MVI", "Modularization", "Design Systems")
     val quality     = listOf("Unit & Snapshot Testing", "Static Analysis", "CI/CD", "Performance")
     val leadership  = listOf("Technical direction", "Code reviews", "Mentoring", "Idea → Production")
-    val currently   = listOf("Releasing MoneyTrack on Google Play", "Shipping Picmorrow on Android & iOS with on-device AI", "Building Bageecha, a KMP plant care app")
+    val currently   = listOf("Releasing MoneyTrack on Google Play", "Shipping Picmorrow on Android & iOS with on-device AI", "Building Bageecha, a KMP plant care app", "Testing my first two games, Gully Fielding and Power Cut")
     val website     = "https://shyakdas.github.io"
 }
 ```
