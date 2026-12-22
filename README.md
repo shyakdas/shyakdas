@@ -78,6 +78,65 @@
 
 ---
 
+## 🌱 Now Building
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 🪴 [Bageecha — Plant Care](https://github.com/shyakdas/Bageecha)
+**Your garden, one list a day.** For home gardeners with a lot of plants: see which plants to water, check and feed today.
+
+- 📷 **Health check from one photo**: snap a sick leaf and see what's wrong and what to do next
+- 🗣️ **Plant helper** you can type or speak to, in 11 Indian languages
+- 🪴 Beds, a care plan and history for every plant, reminders and today's weather tip
+- 📶 Offline first: Firebase Auth and Cloud Firestore keep a copy on the phone and sync in the background
+- 📱 **One codebase, Android and iOS**: Compose Multiplatform UI, Gemini through Firebase AI Logic, an AI badge on every answer
+
+🚧 **In development** · Google Play next<br/>
+🌐 [Website](https://shyakdas.github.io/bageecha/) · ▶️ [30-second tour](https://github.com/shyakdas/Bageecha/blob/main/docs/store/promo-video.mp4)
+
+</td>
+<td width="40%" valign="top">
+
+`Kotlin Multiplatform` `Compose Multiplatform`
+`Firebase` `Firestore` `Gemini` `Koin`
+`Paparazzi` `detekt` `Android` `iOS`
+
+<br/>
+
+<a href="https://github.com/shyakdas/Bageecha">
+  <img src="https://img.shields.io/github/stars/shyakdas/Bageecha?style=social" alt="Stars"/>
+</a>
+<a href="https://github.com/shyakdas/Bageecha/commits">
+  <img src="https://img.shields.io/github/last-commit/shyakdas/Bageecha?style=flat-square&color=2c5364" alt="Last commit"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/shyakdas/Bageecha/blob/main/docs/store/promo-video.mp4">
+  <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/promo-video-thumbnail.jpg" width="100%" alt="Watch the Bageecha promo video"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://shyakdas.github.io/bageecha/">
+    <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/feature-graphic.png" width="720" alt="Bageecha: your garden, one list a day"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/01-one-list-a-day.png" width="160" alt="Your garden, one list a day"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/02-health-check.png" width="160" alt="A health check from one photo"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/03-ask-the-plant-helper.png" width="160" alt="Ask the plant helper"/>
+  <img src="https://raw.githubusercontent.com/shyakdas/Bageecha/main/docs/store/05-every-plant.png" width="160" alt="Every bed, every plant"/>
+</p>
+
+---
+
 ## 🚀 Flagship Project
 
 <table>
@@ -142,7 +201,7 @@ object ShyakDas {
     val architecture = listOf("Clean Architecture", "MVVM / MVI", "Modularization", "Design Systems")
     val quality     = listOf("Unit & Snapshot Testing", "Static Analysis", "CI/CD", "Performance")
     val leadership  = listOf("Technical direction", "Code reviews", "Mentoring", "Idea → Production")
-    val currently   = listOf("Releasing MoneyTrack on Google Play", "Shipping Picmorrow on Android & iOS with on-device AI")
+    val currently   = listOf("Releasing MoneyTrack on Google Play", "Shipping Picmorrow on Android & iOS with on-device AI", "Building Bageecha, a KMP plant care app")
     val website     = "https://shyakdas.github.io"
 }
 ```
